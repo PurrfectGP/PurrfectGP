@@ -1,27 +1,19 @@
 ## Abraham Asimeh
 
-Founder and CTO at Harmonia. I build LLM and computer vision systems and put them
-in front of real users.
+Founder and CTO at Harmonia, London. I build LLM-powered products and the evaluation work that keeps them trustworthy: calibration, drift checks, and testing a model change before it ships.
 
-### What I am working on
+### Public work
 
-Harmonia reads compatibility from three signals: visual taste, personality inferred
-from open text, and HLA immune dissimilarity. The first product out of it, Your Eye,
-is live at harmoniaengine.com. You rate a set of faces and it describes your own eye
-back to you, from your ratings and nothing else. The wider matching platform is still
-in build.
+- [llm-score-calibration](https://github.com/PurrfectGP/llm-score-calibration): four techniques for getting usable numeric scores out of a language model. Dependency-free, tested without an API key.
+- [vertex-gemini3-notes](https://github.com/PurrfectGP/vertex-gemini3-notes): what went wrong migrating a production scorer to Gemini 3 on Vertex AI, with a working client.
 
-Most of my time goes on the scoring. Personality is inferred from free text using Gemini
-on Vertex AI, turned into per-trait numbers that are stable enough to compare between
-people, and I own the calibration that keeps them honest as the models underneath change.
-Visual preference is a fine-tuned vision model over a research face corpus.
+### What I work on
+
+Harmonia builds a visual and compatibility engine for beauty, dating and social platforms ([harmoniaengine.com](https://harmoniaengine.com)). My part is the personality-scoring science: an LLM scorer that turns written answers into trait scores, its calibration, and the checks that stop it drifting when the model underneath changes. I also build product features, including the public demo [See Your Eye](https://harmoniaengine.com/local-network.html). I am moving towards empirical research on LLM evaluation, reliability and safety.
 
 ### Stack
 
-Python, FastAPI, PostgreSQL, Alembic, Redis, Docker. Google Cloud Run and Vertex AI
-for the platform. Railway for Your Eye, two services deploying straight from GitHub on
-push. React, TypeScript and Vite on the front end, plus a fair amount of
-dependency-free vanilla JavaScript where a framework would have been noise.
+Python, FastAPI, PostgreSQL, Redis, Docker. Claude and Gemini APIs. Railway and Google Cloud. TypeScript and plain JavaScript on the front end.
 
 ### Why most of my work is not here
 
@@ -32,6 +24,4 @@ migrations or the calibration design on request.
 
 ### Before this
 
-Google, gTech Ads, Customer Solutions Engineering, October 2024 to March 2026.
-Completed a Level 3 Data Technician apprenticeship. Before that, Google YouTube,
-creator marketing.
+Google, gTech Ads, Customer Solutions Engineering, October 2024 to March 2026 (Level 3 Data Technician). Before that, Google (YouTube), creator marketing.
